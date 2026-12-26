@@ -131,3 +131,7 @@ Enter the patient Name or ID: Alex
 Patient Found:
 {'Unique Patient ID': 'P001', 'Name': 'Alex', 'Age': 32, ...}
 ```
+
+## Licence
+
+MIT, see `LICENSE`. Copyright (c) 2026 saiftherehman.
